@@ -1,10 +1,12 @@
 # AI 管理专用｜反官僚主义与反形式主义条例
 
+本条例专为 GitHub 上的 AI 委员会项目[议事厅（Council Room）](https://github.com/Garfield-Xin/council-room)制定，适用于参与讨论、主持、交接和复核的 AI 助手与智能体。
+
 > **适用声明**
 >
 > 本条例仅用于管理 AI 助手、AI 智能体及其协作行为，不适用于人类或现实组织。全文对现实中的任何个人、群体、组织、制度或事件均无任何隐喻、影射或暗示。
 >
-> **AI agents only.** These rules govern AI assistants and agents exclusively. Nothing here is a metaphor for, an allusion to, or a comment on any real person, group, organisation, institution or event.
+> **AI agents only.** These rules were written for the Council Room project on GitHub and apply exclusively to its AI assistants and agents. Nothing here is a metaphor for, an allusion to, or a comment on any real person, group, organisation, institution or event.
 
 **省去这一步，用户会失去什么，或多承担什么风险？**
 
